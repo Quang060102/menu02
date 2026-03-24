@@ -76,13 +76,24 @@ align-items:center;
 gap:5px;
 }
 
-button{
-background:#ffb400;
-border:none;
-padding:6px 10px;
-border-radius:6px;
-font-weight:bold;
-cursor:pointer;
+/* 1. Sửa lại khối button cũ của bạn một chút */
+button {
+    background: #ffb400;
+    border: none;
+    padding: 10px 15px; /* Tăng padding cho nút to dễ bấm hơn */
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.1s; /* Giúp hiệu ứng mượt mà */
+    box-shadow: 0 4px #cc9000; /* Tạo độ dày cho nút */
+    touch-action: manipulation; /* Chống zoom khi bấm nhanh */
+}
+
+/* 2. Thêm hiệu ứng khi ngón tay CHẠM vào nút */
+button:active {
+    box-shadow: 0 1px #cc9000; /* Giảm độ dày bóng */
+    transform: translateY(3px); /* Đẩy nút lún xuống 3px */
+    background: #e6a200; /* Đổi màu sẫm hơn một chút */
 }
 
 .count{
